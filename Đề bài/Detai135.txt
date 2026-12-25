@@ -1,0 +1,24 @@
+Tạo YARA rules từ CTI và kiểm chứng trên metadata malware
+mục tiêu
+Xây dựng và đánh giá một nguyên mẫu/khung thực nghiệm về chuyển indicators/features thành rules có provenance và test suite; tái lập có chọn lọc bài báo Q1 gần đây, sau đó bổ sung ít nhất một phân tích hoặc biến thể phù hợp với điều kiện môn học.
+Yêu cầu
+"• Phạm vi: chuyển indicators/features thành rules có provenance và test suite. Nêu rõ câu hỏi nghiên cứu, giả thuyết và đối tượng đánh giá.
+• Tài liệu nền: đọc bài báo chính “APIARY: An automatic YARA rule generator for malware detection”, trích phương pháp, dữ liệu, metric và ít nhất 5 hạn chế/điểm cần tái lập.
+• Dữ liệu: sử dụng MalwareBazaar API. Ghi phiên bản/ngày tải, điều khoản sử dụng, checksum hoặc manifest; loại bỏ trùng lặp và ngăn rò rỉ train-test.
+• Triển khai cốt lõi: ingest CTI, extract stable features, generate rules, cross-validation và lifecycle. Phải có baseline rõ ràng và ít nhất một biến thể/cải tiến hợp lý.
+• Thực nghiệm: tối thiểu 3 lần chạy hoặc cross-validation phù hợp; cố định seed; lưu cấu hình, log và artifact. Không chỉ báo cáo Accuracy.
+• Đánh giá: precision, recall, rule aging. Bắt buộc có phân tích lỗi, độ ổn định, giới hạn và chi phí tính toán/triển khai.
+• Tái lập: mã nguồn sạch, requirements/environment lock, README chạy từ đầu, script tải/chuẩn bị dữ liệu và bảng ánh xạ kết quả với paper.
+• Báo cáo: 20-30 trang hoặc theo quy định giảng viên; mô tả đóng góp riêng, không tuyên bố vượt paper nếu chưa có kiểm định phù hợp.
+• Ràng buộc an toàn/đạo đức: chỉ thao tác trên dữ liệu công khai, máy ảo/container và hệ thống do nhóm sở hữu hoặc được cho phép; không quét/tấn công mục tiêu thật."
+các bước thực hiện
+"1. Đọc và lập phiếu tái lập bài báo DOI 10.1016/j.cose.2025.104397: bài toán, giả định, pipeline, dữ liệu, metric và kết quả mục tiêu.
+2. Tải/chuẩn bị MalwareBazaar API; ghi nguồn, giấy phép, phiên bản, checksum, schema và thống kê chất lượng dữ liệu.
+3. Tạo môi trường tái lập bằng YARA, Python, STIX; khóa phiên bản, cấu trúc thư mục, seed và cấu hình phần cứng.
+4. Thực hiện EDA/threat model; xác định leakage, class imbalance, privacy, trust boundary và tiêu chí thành công trước khi huấn luyện/triển khai.
+5. Xây baseline và sau đó ingest CTI, extract stable features, generate rules, cross-validation và lifecycle; viết unit/integration/negative tests cho các trường hợp lỗi hoặc tấn công được phép.
+6. Chạy ma trận thí nghiệm có kiểm soát, lưu raw results, thời gian, tài nguyên và tất cả tham số; không chọn kết quả tốt nhất một cách tùy tiện.
+7. Tính precision, recall, rule aging; so sánh baseline/paper khi có thể, kiểm định hoặc confidence interval, phân tích lỗi và ablation.
+8. Đóng gói demo, mã nguồn, dữ liệu dẫn xuất hợp pháp, báo cáo, slide/video ngắn và hướng dẫn tái lập; làm sạch secret và dữ liệu cá nhân trước khi nộp."
+link dataset
+https://bazaar.abuse.ch/api/

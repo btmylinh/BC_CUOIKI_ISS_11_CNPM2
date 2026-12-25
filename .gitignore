@@ -1,0 +1,20 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Office lock files, separate deliverables & raw archives > 100MB
+~$*
+*.docx
+*.pptx
+*.mp4
+*.pdf.tmp
+docs/
+Đề bài/malwarebazaar_full_csv.zip
+Đề bài/mục tiêu.jpg

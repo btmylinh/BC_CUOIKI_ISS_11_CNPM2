@@ -1,0 +1,37 @@
+{
+  "description": "Normalized Table 3 APIARY Benchmark Datasets in isolated subfolder",
+  "datasets": [
+    {
+      "dataset_id": "kim_2018",
+      "paper_name": "Kim (2018)",
+      "table3_malware": 151,
+      "table3_goodware": 69,
+      "active_malware_sequences": 151,
+      "active_goodware_sequences": 69
+    },
+    {
+      "dataset_id": "syeda_2024",
+      "paper_name": "Syeda and Asghar (2024)",
+      "table3_malware": 574,
+      "table3_goodware": 229,
+      "active_malware_sequences": 547,
+      "active_goodware_sequences": 229
+    },
+    {
+      "dataset_id": "maniriho_2023",
+      "paper_name": "Maniriho et al. (2023)",
+      "table3_malware": 1285,
+      "table3_goodware": 1285,
+      "active_malware_sequences": 1285,
+      "active_goodware_sequences": 1285
+    },
+    {
+      "dataset_id": "oliveira_2019",
+      "paper_name": "Oliveira (2019)",
+      "table3_malware": 42797,
+      "table3_goodware": 1079,
+      "active_malware_sequences": 42797,
+      "active_goodware_sequences": 1079
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "random_seed": 42,
+  "train_malware_count": 173,
+  "test_malware_count": 48,
+  "train_goodware_count": 150,
+  "test_goodware_count": 50,
+  "top_malware_families_train": {
+    "Unknown_Malware": 61,
+    "WARDENStealer": 30,
+    "Vidar": 10,
+    "ValleyRAT": 10,
+    "RemusStealer": 8,
+    "ConnectWise": 6,
+    "CoinMiner": 4,
+    "SalatStealer": 4,
+    "RustyStealer": 4,
+    "NWHStealer": 3
+  },
+  "top_malware_families_test": {
+    "Unknown_Malware": 20,
+    "WARDENStealer": 10,
+    "Vidar": 3,
+    "ValleyRAT": 3,
+    "RustyStealer": 2,
+    "ConnectWise": 2,
+    "RemusStealer": 2,
+    "NWHStealer": 1,
+    "BridgeAgent": 1,
+    "VShell": 1
+  }
+}

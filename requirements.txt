@@ -1,0 +1,14 @@
+# DT135 APIARY Reproduction, Fine-tuning, APIARY-M & Multi-Dataset Benchmark
+# Pinned dependency versions verified on Python 3.14.4 (29/11/2026)
+
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.8
+Pillow==12.2.0
+PyMuPDF==2.0
+pefile==2024.8.26
+ppdeep==20260221
+python-pptx==1.0.2
+pytest==9.2.0

@@ -1,0 +1,82 @@
+{
+  "dataset_name": "MalwareBazaar Recent Malware Samples",
+  "provider": "Abuse.ch MalwareBazaar",
+  "api_endpoint": "https://bazaar.abuse.ch/api/",
+  "download_url": "https://bazaar.abuse.ch/export/csv/recent/",
+  "license": "CC0 1.0 Universal / Abuse.ch Terms of Use",
+  "terms_of_use_url": "https://bazaar.abuse.ch/faq/#tos",
+  "export_date_utc": "2026-10-18 13:17:27 UTC",
+  "download_timestamp": "2026-10-18T13:41:00Z",
+  "raw_files": [
+    {
+      "filename": "malwarebazaar_recent.csv",
+      "relative_path": "Đề bài/malwarebazaar_recent.csv",
+      "filesize_bytes": 406487,
+      "sha256": "1b46bf0a089b726a09872355ab08ac9b59b690f39ed2af8abfc1e38f657b186a",
+      "total_rows": 922,
+      "unique_sha256_count": 922,
+      "duplicate_count": 0
+    },
+    {
+      "filename": "malwarebazaar_full_csv.zip",
+      "relative_path": "Đề bài/malwarebazaar_full_csv.zip",
+      "filesize_bytes": 225721359,
+      "sha256": "5d2fcddf957d4cbeed9424a66d9227fed28f1c59081c693fa12475d3b31a3193",
+      "description": "Toàn bộ cơ sở dữ liệu lịch sử của MalwareBazaar phục vụ mở rộng"
+    }
+  ],
+  "schema": {
+    "first_seen_utc": {"type": "datetime", "nullable": false, "description": "Thời điểm mẫu được phát hiện lần đầu theo giờ quốc tế UTC"},
+    "sha256_hash": {"type": "string(64)", "nullable": false, "description": "Mã băm SHA256 định danh duy nhất của mẫu mã độc"},
+    "md5_hash": {"type": "string(32)", "nullable": false, "description": "Mã băm MD5 của mẫu mã độc"},
+    "sha1_hash": {"type": "string(40)", "nullable": false, "description": "Mã băm SHA1 của mẫu mã độc"},
+    "reporter": {"type": "string", "nullable": false, "description": "Tên người dùng hoặc tổ chức báo cáo mẫu"},
+    "file_name": {"type": "string", "nullable": false, "description": "Tên tệp gốc khi phát tán"},
+    "file_type_guess": {"type": "string", "nullable": false, "description": "Định dạng tệp nhận diện (exe, elf, macho, jar, sh,...)"},
+    "mime_type": {"type": "string", "nullable": false, "description": "Kiểu MIME tương ứng của tệp"},
+    "signature": {"type": "string", "nullable": true, "missing_rate": 0.2885, "description": "Tên họ mã độc (Malware Family) được gán nhãn"},
+    "clamav": {"type": "string", "nullable": true, "missing_rate": 1.0, "description": "Kết quả phát hiện của bộ quét ClamAV"},
+    "vtpercent": {"type": "float", "nullable": true, "missing_rate": 0.9946, "description": "Tỷ lệ phát hiện của VirusTotal"},
+    "imphash": {"type": "string(32)", "nullable": true, "missing_rate": 0.7603, "description": "Mã băm bảng hàm nhập khẩu (chỉ có ở tệp PE/EXE Windows, đạt 100% trên tập EXE)"},
+    "ssdeep": {"type": "string", "nullable": false, "missing_rate": 0.0, "description": "Mã băm tương đồng ngữ cảnh từng phần (Context Triggered Piecewise Hashing)"},
+    "tlsh": {"type": "string", "nullable": false, "missing_rate": 0.0, "description": "Mã băm tương đồng định vị xu hướng (Trend Micro Locality Sensitive Hash)"}
+  },
+  "quality_summary": {
+    "total_records": 922,
+    "unique_samples": 922,
+    "time_span": {
+      "start": "2026-10-16 13:28:38",
+      "end": "2026-10-18 13:17:27",
+      "duration_hours": 47.81
+    },
+    "file_type_distribution": {
+      "elf": 540,
+      "exe": 221,
+      "sh": 60,
+      "macho": 26,
+      "jar": 26,
+      "py": 7,
+      "zip": 6,
+      "ps1": 6,
+      "js": 4,
+      "hta": 4
+    },
+    "pe_exe_subsegment": {
+      "total_exe": 221,
+      "imphash_coverage": "100.0% (221/221)",
+      "labeled_signature_coverage": "63.8% (141/221)",
+      "top_families": {
+        "WARDENStealer": 40,
+        "Vidar": 13,
+        "ValleyRAT": 13,
+        "RemusStealer": 10,
+        "ConnectWise": 8,
+        "RustyStealer": 6,
+        "CoinMiner": 5,
+        "SalatStealer": 5,
+        "NWHStealer": 4,
+        "BridgeAgent": 3
+      }
+    }
+  }
+}
